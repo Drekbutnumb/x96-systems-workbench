@@ -1,6 +1,6 @@
 <div align="center">
 
-# X96 — Systems Engineering Workbench
+# X96 - Systems Engineering Workbench
 
 ### A TV-box engineering project, from diagnosis to custom kernel recovery.
 
@@ -135,6 +135,10 @@ Firmware, partition dumps, native ARM helpers, kernel trees, and device secrets 
 
 ## Validation
 
+**Creator-reported physical validation:** the creator has tested and proven the X96 work on the target device outside the consolidation session and Git history. That device testing is part of the project's development record; detailed per-procedure logs and measurements are not included in this showcase. The table below records the narrower consolidation checks and does not describe all testing performed during development.
+
+
+
 Recorded during consolidation on **2 December 2026**:
 
 | Check | Result |
@@ -149,6 +153,17 @@ Recorded during consolidation on **2 December 2026**:
 The application source was reviewed in full and compared with the installed copy. Review-driven improvements addressed output privacy, sensor unknown states, positive identity checks, serial handling, shell validation, workspace integration, and process tracking.
 
 [Read the validation scope](docs/VALIDATION.md). These results do not establish universal board compatibility, stable overclock settings, firmware authenticity, or successful recovery on another device.
+
+## Local use
+
+This checkout contains portfolio documentation and screenshots, not the private application, device scripts, firmware, or dependencies. Clone it to read the files locally; there is no application install command or `.env` requirement in this public repository.
+
+```bash
+git clone https://github.com/Drekbutnumb/x96-systems-workbench.git
+cd x96-systems-workbench
+```
+
+Future documentation can add sanitized device-validation records while keeping the implementation and raw device data private.
 
 ## Project boundaries
 

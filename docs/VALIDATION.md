@@ -2,6 +2,12 @@
 
 Consolidation date: 2 December 2026.
 
+## Creator-reported device testing
+
+The creator confirms that the X96 work was tested and proven on the target device outside this consolidation session and Git history. This is separate from the checks below. Detailed per-procedure results, raw logs, and measurements are not published here, so this record does not assign additional pass counts or claim validation on other devices.
+
+## Recorded consolidation checks
+
 | Check | Recorded result |
 | :--- | :--- |
 | Selected canonical shell scripts | 54 unique files; source fingerprints retained privately |
